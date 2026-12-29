@@ -1,0 +1,96 @@
+@import url("https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap");
+
+/* 1. COLOR VARIABLES */
+:root {
+  --dark: #3d1a66;
+  --purple: #6d35a8;
+  --accent: #c2357f;
+  --pink-light: #ffc4e1;
+  --bg: #fbf5ff;
+  --card: #fff;
+  --text: #30213f;
+}
+
+/* 2. RESET */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Nunito", system-ui, sans-serif;
+  line-height: 1.6;
+  background: var(--bg);
+  color: var(--text);
+}
+
+h1, h2, h3, .brand {
+  font-family: "Fredoka", "Trebuchet MS", sans-serif;
+  line-height: 1.2;
+}
+
+h2 { color: var(--dark); }
+h3 { color: var(--purple); }
+
+/* 3. HERO SECTION */
+.hero {
+  text-align: center;
+  color: #fff;
+  padding: 1.25rem 1.25rem 7rem;
+  background: linear-gradient(160deg, #2a0f4a, var(--purple) 60%, #b8438f);
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 6vw, 3.25rem);
+  margin-bottom: 1rem;
+}
+
+/* 4. NAVIGATION */
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  max-width: 60rem;
+  margin: 0 auto 4rem;
+}
+
+nav a {
+  color: #fff;
+  margin-left: 1.25rem;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: var(--pink-light);
+}
+
+#menuBtn {
+  display: none;
+  padding: 0.35rem 1.25rem;
+  background: transparent;
+}
+
+/* 5. BUTTONS */
+.btn, #menuBtn {
+  border: 2px solid var(--pink-light);
+  border-radius: 50px;
+  color: #fff;
+  font: 700 1rem "Nunito", system-ui, sans-serif;
+  letter-spacing: 0.03em;
+  cursor: pointer;
+  transition:
+    background-position 0.5s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.btn {
+  display: inline-block;
+}
